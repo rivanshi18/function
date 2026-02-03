@@ -1,0 +1,55 @@
+<html>
+<head>
+<title> javascript function </title>
+</head>
+<body>
+<center><h1> JAVASCRIPT FUNCTION </H1><CENTER>
+<center><h3> NORMAL FUNCTION </h3></center>
+<SCRIPT>
+function greet(){
+document.write("hello");
+}
+greet();
+</SCRIPT>
+
+<br><br>
+<center><h3>FUNCTION WITH PARAMETER</h3></center>
+<SCRIPT>
+function greet(name){
+document.write("hello"+ name);
+}
+greet("rivanshi");
+</SCRIPT>
+<br><br>
+<center><h3>FUNCTION WITH RETURN</h3></center>
+<SCRIPT>
+function square(a){
+return a*a;
+}
+document.write(square(5));
+</SCRIPT>?
+<br><br>
+<center><h3>FUNCTION EXPRESSION</h3></center>
+<SCRIPT>
+let msg = function(){
+document.write("rivanshi chaurasia");
+}
+msg();
+</SCRIPT>
+<br><br>
+<center><h3> ARROW FUNCTION </h3></center>
+<SCRIPT>s
+let add=(a,b) => a+b ;
+document.write(add(2,8));
+</script>
+<br><br>
+<center><h3> ANONYMOUS FUNCTION </h3></center>
+<script>
+function sum(a,b){
+return a+b;
+}
+let result = sum(10,20);
+document.write(result);
+</script>
+</body>
+</html>
